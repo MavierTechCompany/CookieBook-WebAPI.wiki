@@ -8,7 +8,7 @@ This mechanism uses JWT (Json Web Token) to authorize user in WebApi. Every toke
 * The date token was issued
 * URI address of the issuer
 
-Token is created in the _JwtHandler.cs_ service by the method:
+Token is created in the **JwtHandler.cs** service by the method:
 ```csharp
 public async Task<string> CreateTokenAsync(int userId, string role)
 ```
