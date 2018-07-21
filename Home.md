@@ -4,7 +4,7 @@
 ***
 
 ## Mechanisms
-* Authorization mechanism
+* [Authorization mechanism](Authorization-mechanism)
 
 ***
 
