@@ -1,17 +1,17 @@
-## General
+### General
 * Researches
 
 ***
 
-## Mechanisms
+### Mechanisms
 * [Authorization mechanism](Authorization-mechanism)
 
 ***
 
-## Controllers
+### Controllers
 * User Controller
 
 ***
 
-## Domain models
+### Domain models
 * Account
