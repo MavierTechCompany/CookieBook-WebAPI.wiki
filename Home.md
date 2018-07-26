@@ -15,4 +15,5 @@
 ***
 
 ### Domain models
-* Account
+* Base
+  * Account
