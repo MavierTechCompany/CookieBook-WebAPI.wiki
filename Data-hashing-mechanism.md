@@ -1,6 +1,6 @@
 ### Salt generation and password hashing
 
-This mechanism uses HMCASHA512 algorithm to hash password. It also generates salt. To do that you must use one from the **DataHashManager.cs** class methods:
+This mechanism uses HMCASHA512 algorithm to hash password. It also generates salt. To do that you must use one from the **DataHashManager** class methods:
 ```csharp
 public void CalculatePasswordHash(string password, out byte[] passwordHash, out byte[] passwordSalt)
 ```
