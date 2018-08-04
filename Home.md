@@ -10,7 +10,7 @@
 ***
 
 ### Controllers
-* User Controller
+* User Management
 
 ***
 
