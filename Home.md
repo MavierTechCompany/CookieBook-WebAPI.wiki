@@ -6,6 +6,7 @@
 ### Mechanisms
 * [Authorization mechanism](Authorization-mechanism)
 * [Data hashing mechanism](Data-hashing-mechanism)
+* [User registration mechanism](User-registration-mechanism)
 
 ***
 
