@@ -23,11 +23,16 @@ Example of the valid JSON request body:
 
 #### Receiving data
 
-- If all data in JSON response are valid and user exists in the database, then WebAPI returns `200 OK` with user token:
-```json
-{
-eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiI4Iiwicm9sZSI6InVzZXIiLCJuYmYiOjE1MzM5NTUwOTgsImV4cCI6MTUzNDEyNzg5OCwiaWF0IjoxNTMzOTU1MDk4LCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.5gfXdxY90qsHXK25G4L81TS0PC8FTyaCBX55cFtc8iabCfjW6J9AM827Q5Uwn1ati6mZ7knaJbKFVaWK63HQfA
-}
+- If all data in JSON request are valid and user exists in the database, then WebAPI returns `200 OK` with user token:
+```text
+eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.
+eyJuYW1laWQiOiI4Iiwicm9sZSI6InVzZXIiL
+CJuYmYiOjE1MzM5NTUwOTgsImV4cCI6MTUzND
+EyNzg5OCwiaWF0IjoxNTMzOTU1MDk4LCJpc3M
+iOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.5
+gfXdxY90qsHXK25G4L81TS0PC8FTyaCBX55cF
+tc8iabCfjW6J9AM827Q5Uwn1ati6mZ7knaJbK
+FVaWK63HQfA
 ````
 It also returns headers like content type, date, server
 
@@ -36,19 +41,12 @@ It also returns headers like content type, date, server
 For example, when the WebAPI receives not valid data:
 ```json
 {
-    "Nick": [
-        "Nick must starts with the letter and can contains only letters and digits."
-    ],
-    "Login": [
-        "The length of 'Login' must be 20 characters or fewer. You entered 21 characters.",
-        "Invalid value!"
-    ],
     "Password": [
         "The length of 'Password' must be 20 characters or fewer. You entered 21 characters.",
         "Invalid value!"
     ],
-    "UserEmail": [
-        "The length of 'User Email' must be 20 characters or fewer. You entered 21 characters.",
+    "LoginOrEmail": [
+        "The length of 'Login Or Email' must be 20 characters or fewer. You entered 21 characters.",
         "Invalid value!"
     ]
 }
