@@ -67,5 +67,3 @@ For example, when the WebAPI receives not valid data:
     ]
 }
 ````
-
-***
