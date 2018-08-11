@@ -10,7 +10,8 @@
 ***
 
 ### Controllers
-* [User Management](User-Management-Controller)
+* User Management
+  * [User Registration](User-Registration)
 
 ***
 
