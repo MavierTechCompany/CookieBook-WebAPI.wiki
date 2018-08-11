@@ -3,7 +3,7 @@
 #### Important information
 - Available at URI: `http://localhost:5000/user-management/users`
 - Type of success response: `201 Created with user data`
-- Type of error response: `404 with error message`
+- Type of error response: `400 with error message`
 - HTTP method type: `POST`
 
 #### Sending data
@@ -45,7 +45,7 @@ Example of the valid JSON request body:
 ````
 It also returns headers, with one of them is a relative path to the new resource: `Location →/users/6`
 
-- If data aren't valid or user already exists, the WebAPI returns `404 Bad Request` with error message.
+- If data aren't valid or user already exists, the WebAPI returns `400 Bad Request` with error message.
 
 For example, when the WebAPI receives not valid data:
 ```json
