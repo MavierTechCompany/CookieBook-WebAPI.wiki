@@ -12,9 +12,3 @@
 ### Controllers
 * User Management
   * [User Registration](User-Registration)
-
-***
-
-### Domain models
-* Base
-  * Account
