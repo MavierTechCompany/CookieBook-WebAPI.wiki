@@ -12,3 +12,4 @@
 ### Controllers
 * User Management
   * [User Registration](User-Registration)
+  * [User Login](User-Login)
