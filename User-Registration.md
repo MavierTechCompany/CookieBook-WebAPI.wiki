@@ -27,7 +27,7 @@ Example of the valid JSON request body:
 
 #### Receiving data
 
-- If all data in JSON response are valid and user was successfully created, then WebAPI returns `201 Created` with user who has just been created:
+- If all data in JSON request are valid and user was successfully created, then WebAPI returns `201 Created` with user who has just been created:
 ```json
 {
     "userEmail": 3458618104525265484,
