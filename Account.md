@@ -24,7 +24,7 @@ This class is a base class for: [User](User).
 <tr>
 <td>UInt64/ulong</td>
 <td>Login</td>
-<td>This is hashcode of the login provided during registration. Login is designed to distinguish accounts. Login is unique, but can be changed.</td>
+<td>This is hashcode of the login provided during registration. Login is used to distinguish accounts. Login is unique, but can be changed.</td>
 </tr>
 
 <tr>
