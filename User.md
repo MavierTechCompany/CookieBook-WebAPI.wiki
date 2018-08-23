@@ -1,4 +1,17 @@
 ### About
 This class represents user in the system. It inherits from the [Account](Account) class.
 
-## This page of documentation is not completed!
+### Properties
+This class has all properties from [Account](Account) class and the ones listed below.
+
+<table>
+<tr>
+<th>Type</th>
+<th>Name</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td>UInt64/ulong</td>
+<td>UserEmail</td>
+<td>This is hashcode of the email address provided during registration. Email address is used to distinguish accounts. Email address is unique, but can be changed.</td>
