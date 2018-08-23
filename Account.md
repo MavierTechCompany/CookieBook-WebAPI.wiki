@@ -43,6 +43,22 @@ This class is a base class for: [User](User).
 <td>Role</td>
 <td>This is account role in the application. Role is set by the system during registration.</td>
 </tr>
-</table>
 
-## This page of documentation is not completed!
+<tr>
+<td>string</td>
+<td>RestoreKey</td>
+<td>This is account key for access recovery. This is only way to regain access to the account if user has forgotten the password.</td>
+</tr>
+
+<tr>
+<td>DateTime</td>
+<td>CreatedAt</td>
+<td>This is the date and time when the account was created. It is set during registration.</td>
+</tr>
+
+<tr>
+<td>DateTime</td>
+<td>UpdatedAt</td>
+<td>This is the date and time when the account was updated. It is set during registration for the first time. Each account update operation refreshes this property.</td>
+</tr>
+</table>
