@@ -26,6 +26,6 @@ This class has all properties from [Account](Account) class and the ones listed 
 <tr>
 <td>UserImage</td>
 <td>UserImage</td>
-<td>This is a navigation property for the Entity Framework Core. It represents the image of the specific user.</td>
+<td>This is a navigation property for the Entity Framework Core. It represents the image of the given user.</td>
 </tr>
 </table>
