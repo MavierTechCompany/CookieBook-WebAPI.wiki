@@ -31,4 +31,4 @@ This class is a base class for: [UserImage](UserImage).
 <td>UpdatedAt</td>
 <td>This is the date and time when the image was updated. It is set during creation for the first time. Each image update operation refreshes this property.</td>
 </tr>
-</tr>
+</table>
