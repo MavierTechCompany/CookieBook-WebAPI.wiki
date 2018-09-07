@@ -11,8 +11,11 @@
 
 ### Controllers
 * User Management
-  * [User Registration](User-Registration)
-  * [User Login](User-Login)
+  * [Registration](User-Registration)
+  * [Login](User-Login)
+  * [Update](User-update)
+  * [Password management](User-password-management)
+  * [Image management](User-image-management)
 
 ***
 
