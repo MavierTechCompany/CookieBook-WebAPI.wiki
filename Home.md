@@ -22,5 +22,5 @@
 ### Models
 * [Account](Account)
   * [User](User)
-* Image
-  * UserImage
+* [Image](Image)
+  * [UserImage](UserImage)
