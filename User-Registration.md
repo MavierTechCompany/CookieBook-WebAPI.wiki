@@ -8,7 +8,7 @@
 
 #### Sending data
 
-- Data are sending in the JSON format.
+- The data is sent in JSON format.
 - Request body consists of:
   - **nick**: `string` that must match the regular expression
   - **login**: `ulong` representing the login hash, parsed to the `string` format
