@@ -7,7 +7,6 @@
 - HTTP method type: `POST`
 
 #### Sending data
-
 - The data is sent in JSON format.
 - Request body consists of:
   - **nick**: `string` that must match the regular expression
