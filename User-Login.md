@@ -8,7 +8,7 @@
 
 #### Sending data
 
-- Data are sending in the JSON format.
+- The data is sent in JSON format.
 - Request body consists of:
   - **loginOrEmail**: `ulong` representing the login or email hash, parsed to the `string` format
   - **password**: `ulong` representing the password hash, parsed to the `string` format
