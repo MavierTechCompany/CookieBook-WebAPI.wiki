@@ -25,14 +25,10 @@ Example of the valid JSON request body:
 
 - If all data in JSON request are valid and user exists in the database, then WebAPI returns `200 OK` with user token:
 ```text
-eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.
-eyJuYW1laWQiOiI4Iiwicm9sZSI6InVzZXIiL
-CJuYmYiOjE1MzM5NTUwOTgsImV4cCI6MTUzND
-EyNzg5OCwiaWF0IjoxNTMzOTU1MDk4LCJpc3M
-iOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.5
-gfXdxY90qsHXK25G4L81TS0PC8FTyaCBX55cF
-tc8iabCfjW6J9AM827Q5Uwn1ati6mZ7knaJbK
-FVaWK63HQfA
+eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJuYW1laWQiOiI4Iiwicm9sZSI6InVzZXIiL
+CJuYmYiOjE1MzM5NTUwOTgsImV4cCI6MTUzNDEyNzg5OCwiaWF0IjoxNTMzOTU1MDk4LCJpc3M
+iOiJodHRwOi8vbG9jYWxob3N0OjUwMDAifQ.5gfXdxY90qsHXK25G4L81TS0PC8FTyaCBX55cF
+tc8iabCfjW6J9AM827Q5Uwn1ati6mZ7knaJbKFVaWK63HQfA
 ````
 It also returns headers like content type, date, server
 
