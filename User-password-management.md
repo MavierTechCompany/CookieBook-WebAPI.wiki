@@ -26,4 +26,18 @@ Example of the valid JSON request body:
 
 - If all data in JSON request are valid and the password was successfully updated, then WebAPI returns `204 No Content`
 
-...
+- If data aren't valid or user doesn't exist, the WebAPI returns `400 Bad Request` with error message.
+
+For example, when the WebAPI receives not valid data:
+```json
+{
+    "Password": [
+        "The length of 'Password' must be 20 characters or fewer. You entered 23 characters.",
+        "Invalid value!"
+    ],
+    "NewPassword": [
+        "The length of 'New Password' must be 20 characters or fewer. You entered 23 characters.",
+        "Invalid value!"
+    ]
+}
+```
