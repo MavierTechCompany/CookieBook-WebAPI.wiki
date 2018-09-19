@@ -25,8 +25,7 @@ Example of the valid JSON request body:
 #### Receiving data
 
 - If all data in JSON request are valid and the password was successfully updated, then WebAPI returns `204 No Content`
-
-- If data aren't valid or user doesn't exist, the WebAPI returns `400 Bad Request` with error message.
+- If data aren't valid or the user doesn't exist, the WebAPI returns `400 Bad Request` with an error message.
 
 For example, when the WebAPI receives not valid data:
 ```json
