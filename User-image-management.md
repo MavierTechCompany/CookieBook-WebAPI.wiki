@@ -44,3 +44,8 @@ Example of the valid JSON request body:
 #### Receiving data
 
 - If data in JSON request are valid and image was successfully created, then WebAPI returns `201 Created` with image that has just been created:
+
+```json
+{
+}
+```
