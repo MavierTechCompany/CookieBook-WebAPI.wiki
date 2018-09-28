@@ -92,3 +92,14 @@ For example, when the WebAPI receives valid data:
     "updatedAt": "2018-09-27T20:47:47.9700399Z"
 }
 ```
+
+***
+
+### Updating image
+#### Important information
+- Available at URI: `http://localhost:5000/user-management/users/{id}/image`
+- Type of success response: `204 No Content`
+- Type of error response:
+  - `400 with error message`
+  - `403 Forbidden`
+- HTTP method type: `PUT`
