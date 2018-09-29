@@ -143,3 +143,12 @@ Example of the valid JSON request body:
 
 - If data in JSON request are valid and image was successfully created, then WebAPI returns `204 No Content`.
 - If data aren't valid or the image doesn't exist, the WebAPI returns 400 Bad Request with an error message.
+
+For example, when the WebAPI receives not valid data:
+```json
+{
+    "ImageContent": [
+        "This image is not valid!"
+    ]
+}
+```
