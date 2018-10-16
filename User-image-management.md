@@ -50,21 +50,8 @@ For example, when the WebAPI receives valid data:
 
 ```json
 {
-    "user": {
-        "userEmail": 17901773130969907064,
-        "userImageId": 7,
-        "id": 15,
-        "nick": "Tiger2581",
-        "login": 6245029863981498735,
-        "salt": "Tw6eEQLGQGWsMAZaPuhhmY6CUBNmPVI2E8WX5pC7E7GUvbYJa7aDKRBWDDL+67vdVRRf2B80eBFFL+F
-        1MYmK2BX8j97lcJIP27ilh7rBMRlTYOiQ+Wh/Phpna/87vQyKaWvlp/ALitfaUwTFBlF3TBfBr0l9k12Np1Z9pN121T8=",
-        "passwordHash": "rsa6sDW2KjomI9Dq578/lKDUoDg077tn66HCspx0UwJ+/AVPLD70iZUIH+ldi+mTMFHMKKT7iJVraaG6sQ7FWA==",
-        "role": "user",
-        "restoreKey": "@x8@1ibiU@?M",
-        "createdAt": "2018-09-27T20:46:28.3554035",
-        "updatedAt": "2018-09-27T20:47:47.9814679Z"
-    },
     "id": 7,
+    "userRef": 15,
     "imageContent": "/9j/4AAQSkZJRgABAQEASABIAAD/4QAiRXhpZgAATU0AKgAAAAgAAQESAAMAAAABAAEAAAAAAAD
     /2wBDAAIBAQIBAQICAgICAgICAwUDAwMDAwYEBAMFBwYHBwcGBwcICQsJCAgKCAcHCg0KCgsMDAwMBwkODw0MDgsMDAz
     /2wBDAQICAgMDAwYDAwYMCAcIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAz
