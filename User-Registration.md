@@ -30,7 +30,6 @@ Example of the valid JSON request body:
 ```json
 {
     "userEmail": 3458618104525265484,
-    "userImageId": null,
     "userImage": null,
     "id": 6,
     "nick": "BigBear256",
