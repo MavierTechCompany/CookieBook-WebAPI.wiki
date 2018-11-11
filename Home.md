@@ -15,6 +15,7 @@
   * [Registration](User-Registration)
   * [Login](User-Login)
   * [Update](User-update)
+  * [Download](User-Download)
   * [Password management](User-password-management)
   * [Image management](User-image-management)
 
