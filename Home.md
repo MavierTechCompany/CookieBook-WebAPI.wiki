@@ -4,9 +4,9 @@
 ***
 
 ### Mechanisms
-* [Authorization mechanism](Authorization-mechanism)
-* [Data hashing mechanism](Data-hashing-mechanism)
-* [Data shaping mechanism](Data-shaping-mechanism)
+* [Authorization](Authorization-mechanism)
+* [Data hashing](Data-hashing-mechanism)
+* [Data shaping](Data-shaping-mechanism)
 
 ***
 
