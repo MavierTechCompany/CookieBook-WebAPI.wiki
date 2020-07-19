@@ -5,8 +5,8 @@
 
 ***
 
-### Controllers
-* User Management
+### Endpoints
+* User
   * [Registration](User-Registration)
   * [Login](User-Login)
   * [Update](User-update)
