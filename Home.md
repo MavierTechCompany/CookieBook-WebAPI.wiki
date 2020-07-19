@@ -1,8 +1,3 @@
-### General
-* Researches
-
-***
-
 ### Mechanisms
 * [Authorization](Authorization-mechanism)
 * [Data hashing](Data-hashing-mechanism)
